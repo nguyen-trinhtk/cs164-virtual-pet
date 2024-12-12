@@ -1,3 +1,3 @@
-Link to project: [](nguyen-trinhtk.github.io/cs164-virtual-pet)
+View [Virtual Pet Project](nguyen-trinhtk.github.io/cs164-virtual-pet)
 
-Link to documentation: [](nguyen-trinhtk.github.io/cs164-virtual-pet/doc.html)
+View documentation: [Virtual Pet Documentation](nguyen-trinhtk.github.io/cs164-virtual-pet/doc.html)
