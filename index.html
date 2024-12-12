@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+	<title>Tuk the Monkey</title>
+    <script src="./script.js" defer></script>
+    <link rel="icon" type="image/x-icon" href="./asset/normal-removebg.png">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&display=swap');
+        body {
+            background-color: #432fb5;
+            font-family: "IBM Plex Mono", monospace; 
+            font-size: 18px; 
+            margin: 2.5%; 
+        }
+        button {
+            font-family: "IBM Plex Mono", monospace; 
+            border: none; 
+            border-radius: 10px; 
+            padding: 10px;
+            margin: 30px 10px;
+            background-color: #ffa3b1; 
+            font-size: 20px; 
+            color: white;
+        }
+        button:hover {
+            color: #ffa3b1; 
+            background-color: white;
+        }
+        a {
+            position: relative; 
+            color: white; 
+            font-size: 16px;
+        }
+        a:hover {
+            color: #ffc20e;
+        }
+        .center {
+            width: 100%;
+            align-items: center;
+            text-align: center;
+        }
+        </style>
+</head>
+	<body>
+    <div class="center">
+	    <img id="tukimg" src="./asset/normal.png" width="400" height="400">
+    </div>
+    <div class="center">
+	    <img id="actimg" src="./asset/blank.png" width="150" height="150">
+    </div>
+    <div class="center">
+        <button onclick="pat()">Pat</button>
+        <button onclick="banana()">Banana chips</button>
+        <button onclick="hoodie()">Hoodie</button>
+        <button onclick="skate()">Skateboard</button>
+        <button onclick="homework()">CS-164 assignment</button>
+        <button onclick="bed()">Bed</button>
+    </div>
+	<br>
+    <div class="center">
+	    <a href='./doc.html' target='_blank'>View documentation &rarr;</a>
+    </div>
+	<br>
+</body>
+</html>

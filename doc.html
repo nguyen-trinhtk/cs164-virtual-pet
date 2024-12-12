@@ -1,0 +1,197 @@
+<html>
+<head>
+<meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
+    <title>Virtual Pet Project Documentation </title>
+    <link rel="icon" type="image/x-icon" href="./asset/normal-removebg.png">
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&display=swap');
+    body {
+        font-family: "IBM Plex Mono", monospace; 
+        font-size: 18px; 
+        color: #2f3699; 
+        margin: 2.5%; 
+        background-color: #E8E1F6;}	
+    a {
+        color: #e66067;
+    }
+    table, th, td {
+        border: solid 1px;
+    }
+    th, td {
+        padding: 10px;
+    }
+    table {
+        border-collapse: collapse;
+    }
+    img {
+        padding: 10px;
+    }
+    ol {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        list-style-position: inside;
+    }
+    ol li{ 
+        text-align: center;
+    }
+    .center {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+    }
+</style>
+</head>
+<body>
+    <h1 id="top">Virtual Pet Documentation</h1>
+    <h2>Pet name: Tuk the Monkey</h2>
+    <h2>Creator: Nguyen Trinh (ID: nt636)</h2>
+    <h3>CS-164 Project 2-3</h3>
+    <h3>Link to <a href="pest.html" target="_blank">Virtual Pet Project</a></h3>
+    <h3 id="one">1. Introduction</h3>
+    <p>The pet I created for this project is a purple monkey called Tuk.</p>
+    <div class="center">
+        <img src="./asset/normal-removebg.png" width="400" height="400" style="margin:auto;">
+    </div>
+    <p>He is: </p>
+    <ul> 
+        <li>Laidback and cool *sunglasses*</li>
+        <li>Oblivious outside, mellow and caring inside</li>
+        <li>Super easy-going</li>
+        <li>Wishy-washy (yes he is indecisive)</li>
+        <li>Is smart</li>
+        <li>Loves hoodie, hot choc banana and skateboarding</li>
+    </ul>
+    <p>This project is actually inspired by a character with the same name and appearance from a character series called WDZY. For more about Tuk and his friends, please visit <a href="https://www.instagram.com/wdzy_official/" target="_blank">WDZY's official Instagram.</a></p>
+    <h3 id="two">2. States</h3>
+    <p>Tuk will have 5 possible states, each represented by a corresponding number: </p>
+    <ol>
+        <li>Bored</li>
+        <img src="./asset/bored.png" width="200" height="200">
+        
+        <li>Hungry</li>
+        <img src="./asset/hungry.png" width="200" height="200">
+    
+        <li>Sleepy</li>
+        <img src="./asset/sleepy.png" width="200" height="200">
+    
+        <li>Cold</li>
+        <img src="./asset/cold.png" width="200" height="200">
+    
+        <li>Stressed</li>
+        <img src="./asset/stressed.png" width="200" height="200">
+    </ol>
+    <p><i>(The variable <b>'state'</b> used in the code is the number associated with Tuk's current state in the previous list.)</i></p>
+    <p>Of course, these are not the only emotions Tuk has. I call the above states "needy" states. An action is needed to help Tuk get rid of the needy states. <a href="#three">Section 3</a> will discuss more about the actions that user can input. </p>
+    <h3 id="three">3. User's Input</h3>
+    <p>There are a total of 6 actions that a user can do to interact with Tuk. </p>
+    <ol>
+        <li>Pat him</li>
+        <img src="./asset/pat.png" width="100" height="100">
+        <li>Give him banana chips</li>
+        <img src="./asset/banana.png" width="100" height="100">
+        <li>Give him a hoodie</li>
+        <img src="./asset/hoodie.png" width="100" height="100">
+        <li>Give him a skateboard</li>
+        <img src="./asset/skateboard.png" width="100" height="100">
+        <li>Give him CS-164 assignments</li>
+       <img src="./asset/cs164.png" width="100" height="100">
+        <li>Give him a bed</li>
+       <img src="./asset/bed.png" width="100" height="100">
+    </ol>
+    <p>The below table will show how each of Tuk's needy states reacts to the user's action, and which state he is going to be next.</p>
+    <table>
+     <tr>
+      <th>Action \ State</th>      
+      <th>Bored</th>
+      <th>Hungry</th>
+      <th>Sleepy</th>
+      <th>Cold</th>
+      <th>Stressed</th>
+     </tr>
+     <tr>
+      <th>Pat</th>
+      <td>Satisfied &rarr; Sleepy</td>
+      <td>Satisfied &rarr; Hungry</td>
+      <td>Satisfied &rarr; Sleepy</td>
+      <td>Satisfied &rarr; Cold</td>
+      <td>Satisfied &rarr; Random</td>
+     </tr>
+     <tr>
+      <th>Banana Chips</th>
+      <td>Eat &rarr; Random</td>
+      <td>Eat &rarr; Sleepy</td>
+      <td>Reject &rarr; Sleepy</td>
+      <td>Eat &rarr; Random</td>
+      <td>Eat &rarr; Random</td>
+     </tr>
+     <tr>
+      <th>Hoodie</th>
+      <td>Flex hoodie &rarr; Random</td>
+      <td>Flex hoodie &rarr; Hungry</td>
+      <td>Flex hoodie &rarr; Sleepy</td>
+      <td>Flex hoodie &rarr; Random</td>
+      <td>Flex hoodie &rarr; Random</td>
+     </tr>
+     <tr>
+      <th>Skateboard</th>
+      <td>Skate &rarr; Random</td>
+      <td>Skate &rarr; Hungry</td>
+      <td>Reject &rarr; Sleepy</td>
+      <td>Reject &rarr; Cold</td>
+      <td>Skate &rarr; Random</td>
+     </tr>
+     <tr>
+      <th>CS-164 Assignments</th>
+      <td>study &rarr; Stressed</td>
+      <td>Reject &rarr; Hungry</td>
+      <td>Reject &rarr; Sleepy</td>
+      <td>study &rarr; Stressed</td>
+      <td>Reject &rarr; Stressed</td>
+     </tr>
+     <tr>
+      <th>Bed</th>
+      <td>Sleep &rarr; Random</td>
+      <td>Reject &rarr; Hungry</td>
+      <td>Sleep &rarr; Random</td>
+      <td>Sleep &rarr; Random</td>
+      <td>Sleep &rarr; Random</td>
+     </tr>
+    </table>
+    <p>Note that the "random" state means that Tuk will get to any of the 5 needy states mentioned in <a href="#two">Section 2</a>. More information on the process of interacting with Tuk can be found in <a href="#five">Section 5.</a></p>
+    <h3 id="four">4. Transitional States</h3>
+    <p>As notice in <a href="#three">Section 3</a>, when a user click a button, Tuk will transition to an intermediate state called "transitional" state before going to the next needy stage. These include: </p>
+    <ol>
+      <li>Satisfied</li>
+      <img src="./asset/satisfied.png" width="200" height="200">
+      <li>Eat</li>
+      <img src="./asset/eat.png" width="200" height="200">
+      <li>Flex hoodie</li>
+      <img src="./asset/flexsweater.png" width="200" height="200">
+      <li>Skate</li>
+      <img src="./asset/skate.png" width="200" height="200">
+      <li>Study</li>
+      <img src="./asset/hw.png" width="200" height="200">
+      <li>Sleep</li>
+      <img src="./asset/sleep.png" width="200" height="200">
+      <li>Reject</li>
+      <img src="./asset/reject.png" width="200" height="200">
+    </ol>
+    <p><i>(Same with the states, the variable <b>'trans'</b> used in the code is the number associated with Tuk's current transitional state in the previous list.)</i>
+    <h3 id="five">5. Interacting with Tuk </h3>
+    <p>Tuk is very easy to be with. You should just notice his need, and try to fulfill that. He will be random sometimes. but don't worry, he will be nice and cute at the end of the day.</p>
+    <p>When first load the website, user should press "Start" to call Tuk to come. Tuk will for 2 seconds, then he will display a random needy state. User then should click on an action to interact with Tuk. A picture will be displayed to portray what has been selected. After the action is chosen, Tuk will react with a transitional state according to the table/diagram in <a href="#three">Section 3</a>. A new needy state is then displayed, and the process repeats.</p>
+    <p>Note that if the next needy state is indicated as "random", Tuk will turn normal for another second before advancing to the new state.</p>
+    <h3 id="six">6. (Mini) Creator's Note</h3>
+    <p>Hi, this is Nguyen. Just a few words here!</p>
+    <p>First, Tuk is not my original character, but all the artwork used in this project is done by me. I know this is hardly the case but please please please tell me before bringing those pictures of Tuk anywhere. Second, this is for Drexel's CS-164 Project 2 and 3, so...no commercial use here!</p>
+    <p>Also, be patience while playing with Tuk. To avoid any lag/malfunction, don't try to spam all the buttons at once.</p>
+    <p>By the way, I made the art with <a href="https://www.pixilart.com">Pixilart</a>.</p>
+    <p>That is it! Have fun and go <a href="./index.html" target="_blank">play with Tuk</a>! He's an interesting guy to be with I promise :3</p>
+    <br>
+    <div class="center">
+    <a href="#top" style="text-align: center">Back to top &uarr;</a></div>
+    <br><br>
+</body>
+</html>
