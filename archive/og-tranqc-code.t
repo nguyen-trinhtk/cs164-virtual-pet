@@ -1,4 +1,4 @@
-#This program is written in Tranquility, an original language created by Professor Brian Stuart at Drexel University. This is the main programming language used in the CS-164 course. 
+#This program is originally written in Tranquility, a language created by Professor Brian Stuart at Drexel University. This is the main programming language used in the CS-164 course. 
 
 var state, trans, tim, tim1, tim3, tukimg, actimg
 
